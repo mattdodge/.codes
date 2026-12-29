@@ -1,11 +1,11 @@
-# Player name to avatar symbol. Leave the symbol blank to use an initial.
-Bobby: die
-Brad: tree
-Carol: star
-Dan: trophy
-Diane: snowflake
-Jeannette: gift
-Kat: candy-cane
-Manu: ornament
-Matt: domino
-Paige: mitten
+# Avatar filenames in games/avatars/. Leave a value blank to use an initial.
+Bobby: die.svg
+Brad: tree.svg
+Carol: carol.webp
+Dan: dan.webp
+Diane: snowflake.svg
+Jeannette: gift.svg
+Kat: kat.webp
+Manu: ornament.svg
+Matt: matt.webp
+Paige: paige.webp
