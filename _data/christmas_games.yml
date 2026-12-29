@@ -2,6 +2,7 @@
 # game_wins records the archive’s individual-game credits, including team wins and ties.
 - year: 2026
   champion: Matt
+  theme: Pokémon
   prize: The Dodge family Hawaii photo deck of playing cards
   results_heading: Final Scores
   results: |
