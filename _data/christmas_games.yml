@@ -207,6 +207,9 @@
   - name: Catch Phrase
     notes: "- Myrrh wins, Frankincense 2nd"
   photos:
+  - file: 2021-bobby-carol.jpg
+    width: 602
+    height: 803
   - file: 2021-scores.webp
     width: 1144
     height: 643
