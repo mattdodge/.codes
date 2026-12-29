@@ -55,7 +55,6 @@ summary { cursor: pointer; }
 
 .section-heading { margin-bottom: 1.5rem; }
 .section-heading h2 { margin: .22em 0 .12em; letter-spacing: -.035em; }
-.section-heading p:last-child:not(.eyebrow) { max-width: 58ch; margin: .5rem 0 0; color: var(--muted); }
 .year-nav { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 1rem; }
 .pending { margin-bottom: .75rem; }
 
