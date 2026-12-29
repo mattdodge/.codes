@@ -1,5 +1,41 @@
 # Newest tournament first. Photo and attachment paths are relative to games/media/.
 # game_wins records the archive’s individual-game credits, including team wins and ties.
+- year: 2026
+  champion: Matt
+  prize: The Dodge family Hawaii photo deck of playing cards
+  results_heading: Final Scores
+  results: |
+    1. Matt — 8 points
+       - Beat Carol 4–2 in a best-of-seven rock-paper-scissors tiebreaker.
+    2. Carol — 8 points
+    3. Dan and Paige — tied at 0 points
+  games:
+  - name: Pokémon War
+    notes: |-
+      - Winner: Matt
+      - Runner-up: Carol
+  - name: Exploding Kittens
+    notes: |-
+      - Winner: Matt
+      - Runner-up: Carol
+  - name: Trivial Pursuit
+    notes: |-
+      - Winner: Carol
+      - Runner-up: Matt
+      - The game was worth double points, leaving Carol and Matt tied at 8.
+  photos:
+  - file: 2026-tournament-table.webp
+    width: 1200
+    height: 1600
+  - file: 2026-scores.webp
+    width: 1200
+    height: 1600
+  - file: 2026-hawaii-deck.webp
+    width: 1200
+    height: 1600
+  game_wins:
+    Matt: 2
+    Carol: 1
 - year: 2025
   champion: Matt
   prize: Grand prize was the mini-waffle maker. Runner-up prize was a California luggage tag and some Elf car air fresheners
