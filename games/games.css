@@ -88,6 +88,7 @@ summary { cursor: pointer; }
 .game ul { font-size: .94rem; }
 .ruling { margin-top: .8rem; padding: 1rem 1.2rem; border-radius: var(--rounding-400); background: var(--festive-pink); }
 .ruling p { margin: 0; max-width: 85ch; }
+.ruling p + p { margin-top: .65rem; }
 .season-links { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; margin-top: 1.15rem; }
 .season-links a, .fun-fact a { color: var(--red); font-weight: 700; }
 
