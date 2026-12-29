@@ -1,0 +1,241 @@
+---
+title: Christmas Eve Games | The Dodge Family Tournament
+permalink: /games/
+pending_year: 2026
+---
+{%- assign seasons = site.data.christmas_games -%}
+{%- assign latest = seasons.first -%}
+{%- assign first = seasons.last -%}
+{%- assign media = '/games/media/' | relative_url -%}
+{%- assign champions = seasons | group_by: 'champion' | sort: 'size' | reverse -%}
+{%- assign games = '' | split: ',' -%}
+{%- assign players = '' | split: ',' -%}
+{%- assign photo_count = 0 -%}
+{%- for season in seasons -%}
+  {%- if hero_photo == nil and season.photos.first -%}
+    {%- assign hero_photo = season.photos.first -%}
+  {%- endif -%}
+  {%- for game in season.games -%}
+    {%- assign games = games | push: game.name -%}
+  {%- endfor -%}
+  {%- for win in season.game_wins -%}
+    {%- assign players = players | push: win[0] -%}
+  {%- endfor -%}
+  {%- assign photo_count = photo_count | plus: season.photos.size -%}
+{%- endfor -%}
+{%- assign players = players | uniq | sort -%}
+{%- assign game_catalog = games | group_by_exp: 'game', 'game' | sort: 'size' | reverse -%}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#15392d">
+  <meta name="description" content="The Dodge family Christmas Eve Game Tournament archive: champions, scorecards, photos, and the occasional rules dispute, since {{ first.year }}.">
+  <title>{{ page.title }}</title>
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="stylesheet" href="{{ '/games/games.css' | relative_url }}">
+  <script defer src="{{ '/games/games.js' | relative_url }}"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top"><span aria-hidden="true">✲</span> Dodge Family Games</a>
+      <nav aria-label="Main navigation">
+        <a href="#archive">Years</a>
+        <a href="#photos">Photos</a>
+        <a href="#stats">Stats</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-label"><span aria-hidden="true">✦</span> December 24 · The Dodge family</p>
+          <h1 id="title">Christmas<br><span class="title-line">Eve <em>Games<span>.</span></em></span></h1>
+          <p class="hero-intro">Every Christmas Eve, we play for glory, bragging rights, and some very specific prizes. Here’s the record.</p>
+          <a class="button" href="#archive">Explore the archive <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-art">
+          <span class="hero-sparkle sparkle-top" aria-hidden="true">✧</span>
+          <span class="hero-sparkle sparkle-bottom" aria-hidden="true">✦</span>
+          <figure class="hero-print">
+            <img src="{{ media }}{{ hero_photo.file }}" width="{{ hero_photo.width }}" height="{{ hero_photo.height }}" alt="{{ hero_photo.caption | escape }}" fetchpriority="high">
+            <figcaption><span>From the family album</span><span aria-hidden="true">✷</span></figcaption>
+          </figure>
+          <a class="champion-ticket" href="#year-{{ latest.year }}">
+            <span class="eyebrow">{{ latest.year }} champion</span>
+            <strong>{{ latest.champion }} <span aria-hidden="true">↗</span></strong>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="tally">
+      <dl class="wrap tally-inner">
+        <div><dt>Tournaments</dt><dd>{{ seasons.size }}</dd></div>
+        <div><dt>Different games</dt><dd>{{ game_catalog.size }}</dd></div>
+        <div><dt>Champions</dt><dd>{{ champions.size }}</dd></div>
+        <div><dt>On the record since</dt><dd>{{ first.year }}</dd></div>
+      </dl>
+    </div>
+
+    <section class="wrap section" id="archive" aria-labelledby="archive-title">
+      <header class="section-heading">
+        <p class="eyebrow"><span aria-hidden="true">✦</span> The tournament archive</p>
+        <h2 id="archive-title">The yearbook<span>.</span></h2>
+        <p>Pick a Christmas Eve for scores, games, prizes, and the rulings we’re still talking about.</p>
+      </header>
+      <nav class="year-nav" aria-label="Jump to a tournament">
+        {% for season in seasons %}<a href="#year-{{ season.year }}">{{ season.year }}</a>{% endfor %}
+      </nav>
+
+      {% if page.pending_year > latest.year %}
+      <p class="pending"><span aria-hidden="true">✧</span> {{ page.pending_year }} results and photos coming soon.</p>
+      {% endif %}
+
+      <div class="seasons">
+        {% for season in seasons %}
+        <details class="season" id="year-{{ season.year }}"{% if forloop.first %} open{% endif %}>
+          <summary>
+            <span class="season-year">{{ season.year }}</span>
+            <span class="season-meta">
+              <span class="season-winner">{{ season.champion }} <span>· Champion</span></span>
+              {% if season.theme %}<span class="season-theme">{{ season.theme }}</span>{% endif %}
+            </span>
+            <span class="season-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="season-body">
+            {% if season.prize %}<p class="prize"><strong>Prize:</strong> {{ season.prize | escape | newline_to_br }}</p>{% endif %}
+            {% if season.notes %}<div class="season-notes">{{ season.notes | markdownify }}</div>{% endif %}
+            <div class="season-columns">
+              <div class="season-results">
+                <h3>{{ season.results_heading }}</h3>
+                {{ season.results | markdownify }}
+              </div>
+              <div class="season-games">
+                <h3>Games played</h3>
+                <ol class="game-list">
+                  {% for game in season.games %}
+                  <li class="game"><h4>{{ game.name }}</h4>{{ game.notes | markdownify }}</li>
+                  {% endfor %}
+                </ol>
+              </div>
+            </div>
+            {% if season.controversy %}
+            <aside class="ruling">
+              <h3>Controversy corner</h3>
+              {{ season.controversy | markdownify }}
+            </aside>
+            {% endif %}
+            {% if season.photos.first or season.attachment %}
+            <div class="season-links">
+              {% if season.photos.first %}<a href="#photos-{{ season.year }}">See {{ season.year }} photos <span aria-hidden="true">↘</span></a>{% endif %}
+              {% if season.attachment %}<a href="{{ media }}{{ season.attachment.file }}">{{ season.attachment.label }} <span aria-hidden="true">↗</span></a>{% endif %}
+            </div>
+            {% endif %}
+          </div>
+        </details>
+        {% endfor %}
+      </div>
+    </section>
+
+    <section class="photo-section" id="photos" aria-labelledby="photos-title">
+      <div class="wrap section">
+        <header class="section-heading photo-heading">
+          <div>
+            <p class="eyebrow"><span aria-hidden="true">✦</span> {{ photo_count }} photos &amp; scorecards</p>
+            <h2 id="photos-title">The photo roll<span>.</span></h2>
+            <p>Prize poses, game faces, and receipts.</p>
+          </div>
+          <div class="photo-controls" hidden>
+            <button type="button" data-step="-1" aria-controls="photo-roll" aria-label="Previous photo">←</button>
+            <button type="button" data-step="1" aria-controls="photo-roll" aria-label="Next photo">→</button>
+          </div>
+        </header>
+        <div class="photo-roll" id="photo-roll" tabindex="0" role="region" aria-label="Photo carousel">
+          {% for season in seasons %}
+            {% for photo in season.photos %}
+            <figure class="photo-card"{% if forloop.first %} id="photos-{{ season.year }}"{% endif %}>
+              <a href="{{ media }}{{ photo.file }}" class="photo-frame" aria-label="View full image: {{ season.year }} — {{ photo.caption | escape }}">
+                <img src="{{ media }}{{ photo.file }}" width="{{ photo.width }}" height="{{ photo.height }}" alt="{{ photo.caption | escape }}" loading="lazy" decoding="async">
+              </a>
+              <figcaption><span>{{ season.year }}</span>{{ photo.caption | escape }}</figcaption>
+            </figure>
+            {% endfor %}
+          {% endfor %}
+        </div>
+        <a class="album-link" href="https://photos.app.goo.gl/Je4DvDjrLL9Hfohx8">Open the all-time photo album <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="wrap section" id="stats" aria-labelledby="stats-title">
+      <header class="section-heading">
+        <p class="eyebrow"><span aria-hidden="true">✦</span> The all-time scoreboard</p>
+        <h2 id="stats-title">By the numbers<span>.</span></h2>
+        <p>The modern record starts in {{ first.year }}. The bragging rights are forever.</p>
+      </header>
+      <div class="stat-grid">
+        <section class="stat-card" aria-labelledby="champions-title">
+          <h3 id="champions-title">Hall of champions</h3>
+          <ol class="champions-list">
+            {% for champion in champions %}
+            <li>
+              <div><strong>{{ champion.name }}</strong><small>{{ champion.items | map: 'year' | join: ' · ' }}</small></div>
+              <span>{{ champion.size }} {% if champion.size == 1 %}title{% else %}titles{% endif %}</span>
+            </li>
+            {% endfor %}
+          </ol>
+        </section>
+        <section class="stat-card" aria-labelledby="favorites-title">
+          <h3 id="favorites-title">Family favorites</h3>
+          <p class="stat-note">Number of tournaments each game appeared in.</p>
+          <ul class="frequency-list">
+            {% for game in game_catalog limit: 5 %}
+            <li><span>{{ game.name }}</span><meter min="0" max="{{ game_catalog.first.size }}" value="{{ game.size }}" aria-label="{{ game.name }} tournament appearances"></meter><strong>{{ game.size }}</strong></li>
+            {% endfor %}
+          </ul>
+          <details class="extra-stats">
+            <summary>See every game</summary>
+            <ul class="all-games">
+              {% for game in game_catalog %}
+              <li><strong>{{ game.name }} · {{ game.size }}</strong><small>{% assign separator = '' %}{% for season in seasons reversed %}{% assign season_games = season.games | map: 'name' %}{% if season_games contains game.name %}{{ separator }}{{ season.year }}{% assign separator = ' · ' %}{% endif %}{% endfor %}</small></li>
+              {% endfor %}
+            </ul>
+          </details>
+        </section>
+      </div>
+      <details class="stat-card box-score">
+        <summary>Individual game wins by year</summary>
+        <p class="stat-note">Credits as recorded in the family archive, including team wins and ties. Scoring varied by year.</p>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Individual game wins table">
+          <table aria-label="Recorded individual game wins by year">
+            <thead><tr><th scope="col">Year</th>{% for player in players %}<th scope="col">{{ player }}</th>{% endfor %}</tr></thead>
+            <tbody>
+              {% for season in seasons %}
+              <tr><th scope="row"><a href="#year-{{ season.year }}">{{ season.year }}</a></th>{% for player in players %}<td>{{ season.game_wins[player] | default: '–' }}</td>{% endfor %}</tr>
+              {% endfor %}
+            </tbody>
+            <tfoot><tr><th scope="row">Total</th>{% for player in players %}{% assign wins = 0 %}{% for season in seasons %}{% assign wins = wins | plus: season.game_wins[player] %}{% endfor %}<td>{{ wins }}</td>{% endfor %}</tr></tfoot>
+          </table>
+        </div>
+      </details>
+
+      <aside class="fun-fact">
+        <span class="fact-icon" aria-hidden="true">⚄</span>
+        <div><p class="eyebrow">From the archives</p><h3>One domino changed everything.</h3><p>In 2025, Matt scored no points in the first two games. A single domino draw made him a captain for the final. He and Paige won it, and Matt went home with the mini waffle maker.</p><a href="#year-2025">Read the 2025 ruling <span aria-hidden="true">↗</span></a></div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p><span aria-hidden="true">✲</span> Merry Christmas &amp; good game.</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>

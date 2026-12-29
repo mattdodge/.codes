@@ -19,3 +19,10 @@ For CSS changes
 ```bash
 npm run watch
 ```
+
+## Christmas Eve Games
+
+The standalone tournament archive lives at `/games/`. To add a year, prepend a
+record to `_data/christmas_games.yml` and add its photos to `games/media/`. Include
+each image's file name, caption, and dimensions; add the results and game notes in
+Markdown. The year links, gallery, and all-time stats are built from these records.

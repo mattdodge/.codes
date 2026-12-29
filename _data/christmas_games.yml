@@ -1,0 +1,473 @@
+# Newest tournament first. Photo and attachment paths are relative to games/media/.
+# game_wins records the archive’s individual-game credits, including team wins and ties.
+- year: 2025
+  champion: Matt
+  prize: Grand prize was the mini-waffle maker. Runner-up prize was a California luggage tag and some Elf car air fresheners
+  notes: 3 different games were played. The top-3 points scorers from the first two games were the “captains”. Each captain gets randomly matched up with someone else for the final game, Poetry for Neanderthals. The winning captain of the final game wins the prize, the teammate wins the runner-up prize.
+  results_heading: Final Results
+  results: |
+    1. Matt
+    2. Paige
+    3. Bobby
+    4. Dan
+    5. Carol
+    6. Kat
+  games:
+  - name: Pass the Pigs
+    notes: |-
+      - Winner: Dan
+      - Runner-up: Bobby
+  - name: Mexican Train
+    notes: |-
+      - Winner: Bobby
+      - Runner-up: Dan
+  - name: Poetry for Neanderthals
+    notes: |-
+      - Captains: Dan, Bobby, Matt
+        - Matt became a captain via a tie-breaker
+      - Teams (randomly selected)
+        - Matt/Paige - 44 points
+        - Bobby/Carol - 39 points
+        - Dan/Kat - 13 points
+  controversy: After the second game, only 2 players had any points (Dan & Bobby) but the tournament format required 3 captains for the final game. The 3rd captain was selected via a tie-breaker, a random single draw of a domino, highest domino advances. Matt won the tie-breaker and was a captain for the final game, thus making him eligible to win the grand prize. Matt’s team (with Paige) ultimately won the final game crowning Matt as this year’s champion. This happened not only with Matt not ever winning one of the first two games, but also with extremely poor performances in both.
+  photos:
+  - file: 2025-champions.webp
+    caption: Matt and Paige by the Christmas tree
+    width: 719
+    height: 959
+  - file: 2025-table.webp
+    caption: The tournament lineup and wrapped prizes
+    width: 719
+    height: 959
+  - file: 2025-game-table.webp
+    caption: Two players at the Christmas Eve game table
+    width: 719
+    height: 959
+  - file: 2025-lineup.webp
+    caption: The illustrated 2025 tournament rules and game lineup
+    width: 764
+    height: 959
+  - file: 2025-prizes.webp
+    caption: The tournament trophy and mini waffle maker
+    width: 719
+    height: 959
+  - file: 2025-pigs.webp
+    caption: A close-up of the tiny Pass the Pigs pieces
+    width: 719
+    height: 959
+  game_wins:
+    Bobby: 1
+    Dan: 1
+    Matt: 1
+    Paige: 1
+- year: 2024
+  champion: Dan
+  theme: Post Office
+  prize: Dan chose the back scratcher, Paige (Taboo teammate) got the daily pun calendar
+  results_heading: Final Scores
+  results: |
+    1. Dan - 2 games
+       - Dan won the best-of-5 RPS tiebreaker over Matt 3-0
+         - Rock over scissors for final blow
+    2. Matt - 2 games
+    3. Paige - 1 game
+    4. Carol - 0 games
+  games:
+  - name: Bingo
+    notes: |-
+      - 3 games played
+        - Matt/Dan tied game 1
+        - Matt/Dan tied game 2
+        - Paige won game 3
+  - name: USPS Great American Mail Race
+    notes: |-
+      - Matt won with 32 points
+      - Carol runner-up with 31 points
+  - name: Taboo
+    notes: |-
+      - Paige/Dan vs Matt/Carol
+      - Paige/Dan won in a sudden-death tie breaker, Paige got 3, Matt got 1
+      - Controversies
+        - Matt/Carol needed 1 card for the win but Carol, while describing MONARCH, started to use the banned word RULE. This was buzzed and after post-round discussion ruled against her. This was similar to an earlier round when Paige was describing SPOILER ALERT and started to use the banned word RUIN. This violation, however, was not ruled against Paige and they were allowed to keep the card.
+        - In one round, Dan was describing PUMPKIN and Carol was buzzing. He used the word CARVE but Carol didn’t notice. Immediately after the card, during the round, Matt, who couldn’t see the card, expressed his surprise that CARVE wasn’t on the no-say list. At this point Carol and Dan double checked and realized that it was a violation. During a post-round discussion, it was decided that since Carol didn’t see the violation and she was manning the buzzer the point would still count for Paige/Dan.
+  photos:
+  - file: 2024-mail-race.webp
+    caption: The Great American Mail Race board, mid-game
+    width: 1200
+    height: 1600
+  - file: 2024-mail-and-trophy.webp
+    caption: The Mail Race game and the tournament trophy
+    width: 1200
+    height: 1600
+  - file: 2024-celebration.webp
+    caption: Dan celebrating from the couch
+    width: 1200
+    height: 1600
+  - file: 2024-champion.webp
+    caption: Dan showing off the tournament prizes
+    width: 1200
+    height: 1600
+  game_wins:
+    Dan: 2
+    Matt: 2
+    Paige: 1
+- year: 2023
+  champion: Paige
+  theme: Electricity
+  prize: 'Matt won the prize, via raffle: Electric Bug Zapper'
+  results_heading: Final Scores
+  results: |
+    1. Paige - 10
+       - Paige won the best-of-7 RPS tiebreaker over Kat 4-3
+         - Scissors over Paper for final blow
+    2. Kat - 10
+    3. Matt - 9
+    4. Bobby - 9
+    5. Dan - 7
+    6. Carol - 4
+  games:
+  - name: Exploding Kittens
+    notes: |-
+      - 2 games played
+        - Kat wins game 1, Dan last place
+        - Paige wins game 2, Kat last place
+  - name: Taboo
+    notes: |-
+      - Played 30 minutes (2 games)
+        - Paige/Dan/Bobby won game 1 (30 - 22)
+        - Paige/Kat/Matt won game 2 (30 - 26)
+  - name: Left Center Right
+    notes: |-
+      - Played 30 minutes
+        - Carol won game 1
+        - Kat won game 2
+        - Bobby won game 3
+        - Matt won game 4
+        - Dan won game 5
+  attachment:
+    file: 2023-tournament-poem.pdf
+    label: Read the 2023 tournament poem (PDF)
+  photos:
+  - file: 2023-rules-and-scores.webp
+    caption: The Electricity tournament scoresheet and rules
+    width: 1600
+    height: 1316
+  - file: 2023-trophy.webp
+    caption: The trophy handoff by the Christmas tree
+    width: 719
+    height: 959
+  - file: 2023-tiebreaker.webp
+    caption: Two players facing off across the table
+    width: 1279
+    height: 959
+  - file: 2023-couch.webp
+    caption: Players on the couch during game night
+    width: 1279
+    height: 959
+  - file: 2023-game-night.webp
+    caption: The family gathered in the living room for games
+    width: 1279
+    height: 959
+  game_wins:
+    Dan: 1
+    Paige: 2
+- year: 2022
+  champion: Paige
+  prize: Bluetooth speaker/flower pot
+  results_heading: Final Scores
+  results: |
+    1. Paige - 4
+    2. Matt - 3
+    3. Dan - 3
+    4. Carol - 2
+  games:
+  - name: Left Center Right
+    notes: "- Dan wins, Carol 2nd"
+  - name: Exploding Kittens
+    notes: "- Paige wins, Carol 2nd"
+  - name: Scattergories
+    notes: "- Matt wins, Paige 2nd"
+  photos:
+  - file: 2022-scores.webp
+    caption: The 2022 scoresheet with Paige marked as the winner
+    width: 1600
+    height: 856
+  game_wins:
+    Dan: 1
+    Matt: 1
+    Paige: 1
+- year: 2021
+  champion: Dan
+  notes: |-
+    3 Teams of 2
+
+    Gold: Bobby & Carol
+
+    Frankincense: Kat & Paige
+
+    Myrrh: Matt & Dan
+  results_heading: Final Scores
+  results: |
+    1. Myrrh - 12
+       - Dan beat Matt in best of 9 RPS 5-4
+         - Scissors over Paper for final blow
+    2. Frankincense - 2
+    3. Gold - 2
+  games:
+  - name: Left Center Right
+    notes: "- Myrrh wins, Frankincense 2nd"
+  - name: Taboo
+    notes: "- Myrrh wins, Gold 2nd"
+  - name: Pictionary
+    notes: "- Myrrh wins, Frankincense 2nd"
+  - name: Catch Phrase
+    notes: "- Myrrh wins, Frankincense 2nd"
+  photos:
+  - file: 2021-scores.webp
+    caption: The Gold, Frankincense, and Myrrh team scoresheet
+    width: 1144
+    height: 643
+  game_wins:
+    Dan: 4
+    Matt: 4
+- year: 2020
+  champion: Paige
+  prize: Face masks and snack mix
+  results_heading: Final Results
+  results: |
+    1. Paige
+    2. Matt
+    3. Dan
+    4. Carol
+    5. Manu
+  games:
+  - name: Fish Bowl
+    notes: "- Paige/Matt 1st"
+  - name: Ping Pong Toss
+    notes: "- Paige/Dan 1st"
+  - name: Left Center Right
+    notes: "- Matt 1st"
+  photos:
+  - file: 2020-champion.webp
+    caption: Paige with her prizes and a Santa hat
+    width: 816
+    height: 1088
+  game_wins:
+    Dan: 1
+    Matt: 2
+    Paige: 2
+- year: 2019
+  champion: Dan
+  notes: Each game has a different set of 3 teams of 3. Teams were preset before the tournament began
+  results_heading: Final Results
+  results: |
+    1. Dan - 18
+    2. Paige - 14
+    3. Manu - 13
+    4. Carol - 12
+    5. Diane - 11
+    6. Bobby - 10
+    7. Kat - 10
+    8. Matt - 9
+    9. Brad - 6
+  games:
+  - name: Left Center Right
+    notes: "- Matt 1st, Brad/Carol 2nd"
+  - name: Cranium
+    notes: "- Bobby/Dan/Kat win"
+  - name: Catch Phrase
+    notes: "- Dan 1st, Diane/Paige 2nd"
+  photos:
+  - file: 2019-scores.webp
+    caption: The color-coded 2019 tournament scoresheets
+    width: 1200
+    height: 1600
+  game_wins:
+    Bobby: 1
+    Dan: 2
+    Kat: 1
+    Matt: 1
+- year: 2018
+  champion: Matt
+  results_heading: Final Results
+  results: |
+    1. Matt - 12.5
+    2. Carol - 11.5
+    3. Paige - 10.5
+    4. Bobby - 8
+    5. Dan - 7
+    6. Manu - 4.5
+  games:
+  - name: Left Center Right
+    notes: |-
+      - Play 30 minutes, 3 points for each win
+      - Paige 1st, Manu 2nd
+  - name: Scattergories
+    notes: |-
+      - Play 6 rounds
+      - Matt 1st, Bobby 2nd
+  - name: Wii Bowling
+    notes: |-
+      - 2 matches, 3 bowlers each
+      - Matt & Carol winners, Bobby & Dan runners up
+  - name: Catch Phrase
+    notes: |-
+      - 3 games to 7 - different teams each game
+      - Carol & Dan winners, Matt & Paige runners up
+  photos:
+  - file: 2018-scores.webp
+    caption: Handwritten scores and game notes from 2018
+    width: 879
+    height: 602
+  game_wins:
+    Carol: 2
+    Dan: 1
+    Matt: 2
+    Paige: 1
+- year: 2017
+  champion: Carol
+  prize: |-
+    Winner (Carol) got Codenames + Popcorn
+    Paige, via raffle (5th place), won a Toilet Light
+  results_heading: Final Results
+  results: |
+    1. Carol - 11.5
+    2. Matt - 11
+    3. Manu - 8.5
+    4. Bobby - 7.5
+    5. Paige - 7
+    6. Diane - 6
+    7. Kat - 5
+    8. Brad - 4.5
+    9. Dan - 0
+  games:
+  - name: Left Center Right
+    notes: "- Matt/Manu/Brad/Carol all tied for first"
+  - name: Double Ditto
+    notes: "- Matt/Bobby winners"
+  - name: Catch Phrase
+    notes: "- Carol/Diane/Kat/Manu/Paige all winners"
+  photos:
+  - file: 2017-scores.webp
+    caption: The tournament grid and final scores from 2017
+    width: 878
+    height: 635
+  - file: 2017-champion.webp
+    caption: Carol holding Codenames, her second championship prize in three years
+    width: 612
+    height: 1088
+  game_wins:
+    Bobby: 1
+    Carol: 2
+    Kat: 1
+    Matt: 2
+    Paige: 1
+    Diane: 1
+    Manu: 2
+- year: 2016
+  champion: Dan
+  results_heading: Final Results
+  results: |
+    1. Dan - 10
+    2. Carol - 7.5
+    3. Diane - 5
+    4. Paige - 3
+    5. Bobby - 3
+    6. Matt - 2.5
+  games:
+  - name: Left Center Right
+    notes: "- Dan wins"
+  - name: Michigan Rummy
+    notes: "- Dan wins"
+  - name: Catch Phrase
+    notes: "- Paige/Carol/Diane win"
+  photos:
+  - file: 2016-scores.webp
+    caption: The handwritten 2016 tournament scoresheet
+    width: 694
+    height: 476
+  game_wins:
+    Carol: 1
+    Dan: 2
+    Paige: 1
+    Diane: 1
+- year: 2015
+  champion: Carol
+  results_heading: Final Results
+  results: |
+    1. Carol - 19
+    2. Bobby - 17
+    3. Matt - 9
+    4. Dan - 7
+    5. Manu - 6
+    6. Paige - 5
+  games:
+  - name: Michigan Rummy
+    notes: "- Carol wins"
+  - name: Wii Bowling
+    notes: "- Bobby wins"
+  - name: Catch Phrase
+    notes: "- Bobby/Carol/Manu win"
+  - name: Scattergories
+    notes: "- Carol wins"
+  photos:
+  - file: 2015-scores.webp
+    caption: The 2015 scoresheet, with Carol’s winning total circled
+    width: 643
+    height: 360
+  game_wins:
+    Bobby: 2
+    Carol: 3
+    Manu: 1
+- year: 2014
+  champion: Matt
+  results_heading: Final Results
+  results: |
+    1. Matt - 12
+    2. Paige - 8
+    3. Bobby - 5
+    4. Jeannette - 5
+    5. Carol - 2
+    6. Dan - 0
+    7. Manu - 1
+  games:
+  - name: Michigan Rummy
+    notes: "- Jeannette wins, Paige 2nd"
+  - name: Scattergories
+    notes: "- Matt wins, Paige 2nd"
+  - name: Catch Phrase
+    notes: "- Matt wins, Bobby 2nd"
+  photos:
+  - file: 2014-scores.webp
+    caption: The 2014 scorecards, including a Scattergories grid
+    width: 903
+    height: 619
+  game_wins:
+    Matt: 2
+    Jeannette: 1
+- year: 2013
+  champion: Bobby
+  results_heading: Final Results
+  results: |
+    1. Bobby - 13
+    2. Dan - 11
+    3. Paige - 8
+    4. Carol - 5
+    5. Matt - 5
+    6. Jeannette - 3
+  games:
+  - name: Michigan Rummy
+    notes: "- Dan wins, Bobby 2nd"
+  - name: Catch Phrase
+    notes: "- Paige/Dan/Bobby win"
+  - name: Scattergories
+    notes: "- Bobby wins, Carol 2nd"
+  photos:
+  - file: 2013-scores.webp
+    caption: The handwritten scores from the first tournament in the archive
+    width: 932
+    height: 490
+  game_wins:
+    Bobby: 2
+    Dan: 2
+    Paige: 1
