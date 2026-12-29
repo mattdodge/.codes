@@ -25,7 +25,8 @@ if (cards.length > 1) {
 
     const step = cards[1].offsetLeft - cards[0].offsetLeft;
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    roll.scrollBy({ left: step * Number(button.dataset.step), behavior: reducedMotion ? 'auto' : 'smooth' });
+    const direction = button.name === 'previous' ? -1 : 1;
+    roll.scrollBy({ left: step * direction, behavior: reducedMotion ? 'auto' : 'smooth' });
   });
 
   roll.addEventListener('scroll', updateControls, { passive: true });

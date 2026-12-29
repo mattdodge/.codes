@@ -14,6 +14,7 @@ pending_year: 2026
 {%- for season in seasons -%}
   {%- if hero_photo == nil and season.photos.first -%}
     {%- assign hero_photo = season.photos.first -%}
+    {%- assign hero_year = season.year -%}
   {%- endif -%}
   {%- for game in season.games -%}
     {%- assign games = games | push: game.name -%}
@@ -30,10 +31,11 @@ pending_year: 2026
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#15392d">
+  <meta name="theme-color" content="#ffffff">
   <meta name="description" content="The Dodge family Christmas Eve Game Tournament archive: champions, scorecards, photos, and the occasional rules dispute, since {{ first.year }}.">
   <title>{{ page.title }}</title>
   <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="stylesheet" href="{{ '/games/vendor/gestalt.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/games/games.css' | relative_url }}">
   <script defer src="{{ '/games/games.js' | relative_url }}"></script>
 </head>
@@ -41,11 +43,11 @@ pending_year: 2026
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header" id="top">
     <div class="wrap header-inner">
-      <a class="wordmark" href="#top"><span aria-hidden="true">✲</span> Dodge Family Games</a>
+      <a class="wordmark" href="#top"><span class="wordmark-icon">{% include christmas_gestalt.html component='sparkle' %}</span> Dodge Family Games</a>
       <nav aria-label="Main navigation">
-        <a href="#archive">Years</a>
-        <a href="#photos">Photos</a>
-        <a href="#stats">Stats</a>
+        {% include christmas_gestalt.html component='nav' href='#archive' text='Years' %}
+        {% include christmas_gestalt.html component='nav' href='#photos' text='Photos' %}
+        {% include christmas_gestalt.html component='nav' href='#stats' text='Stats' %}
       </nav>
     </div>
   </header>
@@ -54,21 +56,19 @@ pending_year: 2026
     <section class="hero" aria-labelledby="title">
       <div class="wrap hero-inner">
         <div class="hero-copy">
-          <p class="eyebrow hero-label"><span aria-hidden="true">✦</span> December 24 · The Dodge family</p>
-          <h1 id="title">Christmas<br><span class="title-line">Eve <em>Games<span>.</span></em></span></h1>
+          <p class="eyebrow hero-label">{% include christmas_gestalt.html component='sparkle' %} December 24 · The Dodge family</p>
+          {% include christmas_gestalt.html component='title' id='title' %}
           <p class="hero-intro">Every Christmas Eve, we play for glory, bragging rights, and some very specific prizes. Here’s the record.</p>
-          <a class="button" href="#archive">Explore the archive <span aria-hidden="true">↓</span></a>
+          {% include christmas_gestalt.html component='primary' href='#archive' text='Explore the archive' %}
         </div>
         <div class="hero-art">
-          <span class="hero-sparkle sparkle-top" aria-hidden="true">✧</span>
-          <span class="hero-sparkle sparkle-bottom" aria-hidden="true">✦</span>
-          <figure class="hero-print">
-            <img src="{{ media }}{{ hero_photo.file }}" width="{{ hero_photo.width }}" height="{{ hero_photo.height }}" alt="{{ hero_photo.caption | escape }}" fetchpriority="high">
-            <figcaption><span>From the family album</span><span aria-hidden="true">✷</span></figcaption>
+          <figure class="hero-pin">
+            <img src="{{ media }}{{ hero_photo.file }}" width="{{ hero_photo.width }}" height="{{ hero_photo.height }}" alt="Photo from the {{ hero_year }} Christmas Eve tournament" fetchpriority="high">
+            <div class="photo-year" aria-hidden="true">{% include christmas_gestalt.html component='badge' text=hero_year %}</div>
           </figure>
           <a class="champion-ticket" href="#year-{{ latest.year }}">
-            <span class="eyebrow">{{ latest.year }} champion</span>
-            <strong>{{ latest.champion }} <span aria-hidden="true">↗</span></strong>
+            <div aria-hidden="true">{% include christmas_gestalt.html component='avatar-small' player=latest.champion %}</div>
+            <span><span class="eyebrow">{{ latest.year }} champion</span><strong>{{ latest.champion }}</strong></span>
           </a>
         </div>
       </div>
@@ -86,15 +86,19 @@ pending_year: 2026
     <section class="wrap section" id="archive" aria-labelledby="archive-title">
       <header class="section-heading">
         <p class="eyebrow"><span aria-hidden="true">✦</span> The tournament archive</p>
-        <h2 id="archive-title">The yearbook<span>.</span></h2>
+        {% include christmas_gestalt.html component='heading' id='archive-title' text='The yearbook' %}
         <p>Pick a Christmas Eve for scores, games, prizes, and the rulings we’re still talking about.</p>
       </header>
       <nav class="year-nav" aria-label="Jump to a tournament">
-        {% for season in seasons %}<a href="#year-{{ season.year }}">{{ season.year }}</a>{% endfor %}
+        {% for season in seasons %}
+          {% assign year_link = '#year-' | append: season.year %}
+          {% include christmas_gestalt.html component='year' href=year_link text=season.year %}
+        {% endfor %}
       </nav>
 
       {% if page.pending_year > latest.year %}
-      <p class="pending"><span aria-hidden="true">✧</span> {{ page.pending_year }} results and photos coming soon.</p>
+      {% assign pending_text = page.pending_year | append: ' results and photos coming soon' %}
+      <div class="pending">{% include christmas_gestalt.html component='badge' text=pending_text %}</div>
       {% endif %}
 
       <div class="seasons">
@@ -103,10 +107,10 @@ pending_year: 2026
           <summary>
             <span class="season-year">{{ season.year }}</span>
             <span class="season-meta">
-              <span class="season-winner">{{ season.champion }} <span>· Champion</span></span>
+              <span class="season-winner">{{ season.champion }} <small>· Champion</small></span>
               {% if season.theme %}<span class="season-theme">{{ season.theme }}</span>{% endif %}
             </span>
-            <span class="season-toggle" aria-hidden="true"></span>
+            <span class="season-toggle">{% include christmas_gestalt.html component='expand' %}</span>
           </summary>
           <div class="season-body">
             {% if season.prize %}<p class="prize"><strong>Prize:</strong> {{ season.prize | escape | newline_to_br }}</p>{% endif %}
@@ -148,50 +152,53 @@ pending_year: 2026
         <header class="section-heading photo-heading">
           <div>
             <p class="eyebrow"><span aria-hidden="true">✦</span> {{ photo_count }} photos &amp; scorecards</p>
-            <h2 id="photos-title">The photo roll<span>.</span></h2>
+            {% include christmas_gestalt.html component='heading' id='photos-title' text='The photo roll' %}
             <p>Prize poses, game faces, and receipts.</p>
           </div>
           <div class="photo-controls" hidden>
-            <button type="button" data-step="-1" aria-controls="photo-roll" aria-label="Previous photo">←</button>
-            <button type="button" data-step="1" aria-controls="photo-roll" aria-label="Next photo">→</button>
+            {% include christmas_gestalt.html component='previous' %}
+            {% include christmas_gestalt.html component='next' %}
           </div>
         </header>
         <div class="photo-roll" id="photo-roll" tabindex="0" role="region" aria-label="Photo carousel">
           {% for season in seasons %}
             {% for photo in season.photos %}
-            <figure class="photo-card"{% if forloop.first %} id="photos-{{ season.year }}"{% endif %}>
-              <a href="{{ media }}{{ photo.file }}" class="photo-frame" aria-label="View full image: {{ season.year }} — {{ photo.caption | escape }}">
-                <img src="{{ media }}{{ photo.file }}" width="{{ photo.width }}" height="{{ photo.height }}" alt="{{ photo.caption | escape }}" loading="lazy" decoding="async">
+            <div class="photo-card"{% if forloop.first %} id="photos-{{ season.year }}"{% endif %}>
+              <a href="{{ media }}{{ photo.file }}" class="photo-frame" aria-label="View {{ season.year }} archive image {{ forloop.index }} of {{ forloop.length }}">
+                <img src="{{ media }}{{ photo.file }}" width="{{ photo.width }}" height="{{ photo.height }}" alt="" loading="lazy" decoding="async">
+                <div class="photo-year" aria-hidden="true">{% include christmas_gestalt.html component='badge' text=season.year %}</div>
               </a>
-              <figcaption><span>{{ season.year }}</span>{{ photo.caption | escape }}</figcaption>
-            </figure>
+            </div>
             {% endfor %}
           {% endfor %}
         </div>
-        <a class="album-link" href="https://photos.app.goo.gl/Je4DvDjrLL9Hfohx8">Open the all-time photo album <span aria-hidden="true">↗</span></a>
+        <div class="album-link">{% include christmas_gestalt.html component='secondary' href='https://photos.app.goo.gl/Je4DvDjrLL9Hfohx8' text='Open the all-time photo album' %}</div>
       </div>
     </section>
 
     <section class="wrap section" id="stats" aria-labelledby="stats-title">
       <header class="section-heading">
         <p class="eyebrow"><span aria-hidden="true">✦</span> The all-time scoreboard</p>
-        <h2 id="stats-title">By the numbers<span>.</span></h2>
+        {% include christmas_gestalt.html component='heading' id='stats-title' text='By the numbers' %}
         <p>The modern record starts in {{ first.year }}. The bragging rights are forever.</p>
       </header>
       <div class="stat-grid">
         <section class="stat-card" aria-labelledby="champions-title">
-          <h3 id="champions-title">Hall of champions</h3>
+          {% include christmas_gestalt.html component='subheading' id='champions-title' text='Hall of champions' %}
           <ol class="champions-list">
             {% for champion in champions %}
             <li>
-              <div><strong>{{ champion.name }}</strong><small>{{ champion.items | map: 'year' | join: ' · ' }}</small></div>
+              <div class="champion-name">
+                <div aria-hidden="true">{% include christmas_gestalt.html component='avatar-small' player=champion.name %}</div>
+                <div><strong>{{ champion.name }}</strong><small>{{ champion.items | map: 'year' | join: ' · ' }}</small></div>
+              </div>
               <span>{{ champion.size }} {% if champion.size == 1 %}title{% else %}titles{% endif %}</span>
             </li>
             {% endfor %}
           </ol>
         </section>
         <section class="stat-card" aria-labelledby="favorites-title">
-          <h3 id="favorites-title">Family favorites</h3>
+          {% include christmas_gestalt.html component='subheading' id='favorites-title' text='Family favorites' %}
           <p class="stat-note">Number of tournaments each game appeared in.</p>
           <ul class="frequency-list">
             {% for game in game_catalog limit: 5 %}
@@ -223,6 +230,17 @@ pending_year: 2026
           </table>
         </div>
       </details>
+
+      <section class="player-roster" aria-labelledby="roster-title">
+        <p class="eyebrow"><span aria-hidden="true">✦</span> Around the table</p>
+        {% include christmas_gestalt.html component='subheading' id='roster-title' text='Meet the players' %}
+        <ul>
+          {% for entry in site.data.christmas_players %}
+          {% assign player = entry[0] %}
+          <li><div aria-hidden="true">{% include christmas_gestalt.html component='avatar-large' player=player %}</div><span>{{ player }}</span></li>
+          {% endfor %}
+        </ul>
+      </section>
 
       <aside class="fun-fact">
         <span class="fact-icon" aria-hidden="true">⚄</span>

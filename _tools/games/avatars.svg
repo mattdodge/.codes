@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="die" viewBox="0 0 48 48">
+    <circle cx="24" cy="24" r="24" fill="#9f2d3c"/>
+    <rect x="12" y="12" width="24" height="24" rx="5" fill="#fff1d7" transform="rotate(-12 24 24)"/>
+    <path d="M18 18h.01m12 0h.01m-6 6h.01m-6 6h.01m12 0h.01" transform="rotate(-12 24 24)" stroke="#9f2d3c" stroke-width="3.7" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="tree" viewBox="0 0 48 48">
+    <circle cx="24" cy="24" r="24" fill="#173c32"/>
+    <path d="M24 9l8 11h-4l8 12H12l8-12h-4Z" fill="#9ed2a7"/>
+    <path d="M22 32h4v6h-4z" fill="#f3cb73"/>
+    <circle cx="27" cy="26" r="1.7" fill="#fff1d7"/>
+    <circle cx="21" cy="23" r="1.7" fill="#f3cb73"/>
+  </symbol>
+  <symbol id="star" viewBox="0 0 48 48">
+    <circle cx="24" cy="24" r="24" fill="#f4ccc5"/>
+    <path d="m24 8 4.5 10.5L40 20l-8.5 7.5 2.3 11.2L24 33l-9.8 5.7 2.3-11.2L8 20l11.5-1.5Z" fill="#962d3a"/>
+    <path d="M24 18v10m-5-5h10" stroke="#fff1d7" stroke-width="1.6" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="trophy" viewBox="0 0 48 48">
+    <circle cx="24" cy="24" r="24" fill="#a93743"/>
+    <path d="M18 19h12v6a6 6 0 0 1-12 0zM18 20h-6v2a5 5 0 0 0 6 5m12-7h6v2a5 5 0 0 1-6 5m-6 4v6m-5 0h10" fill="none" stroke="#f5ce76" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M24 9v5m-6-3 2 3m10-3-2 3" stroke="#fff1d7" stroke-width="1.5" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="snowflake" viewBox="0 0 48 48">
+    <circle cx="24" cy="24" r="24" fill="#244d62"/>
+    <g fill="none" stroke="#e4f3ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M24 10v28m-12-21 24 14m0-14-24 14M20 14l4 4 4-4m-8 20 4-4 4 4M13 22l5-1-1-5m18 10-5 1 1 5M17 32l1-5-5-1m18-10-1 5 5 1"/>
+    </g>
+  </symbol>
+  <symbol id="gift" viewBox="0 0 48 48">
+    <circle cx="24" cy="24" r="24" fill="#f2cb79"/>
+    <path d="M14 23h20v13H14zM12 18h24v6H12z" fill="#a33140"/>
+    <path d="M24 36V18c-6 0-10-2-8-5 2-3 6 0 8 5 2-5 6-8 8-5 2 3-2 5-8 5Z" fill="none" stroke="#fff0d1" stroke-width="2.3" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="candy-cane" viewBox="0 0 48 48">
+    <circle cx="24" cy="24" r="24" fill="#614067"/>
+    <path d="M16 35V18a7 7 0 1 1 14 0" fill="none" stroke="#fff1d7" stroke-width="6.5" stroke-linecap="round"/>
+    <path d="m13 30 6 3m-6-12 6 3m-5-9 5 2m1-8 2 6m6-4-2 5" stroke="#dc6b74" stroke-width="2.6"/>
+  </symbol>
+  <symbol id="ornament" viewBox="0 0 48 48">
+    <circle cx="24" cy="24" r="24" fill="#b9d8b7"/>
+    <path d="M22 11h4v5h-4z" fill="#213f34"/>
+    <circle cx="24" cy="26" r="11" fill="#245747"/>
+    <path d="M14 24c5 2 15 2 20 0m-17 7c4 1 10 1 14 0" fill="none" stroke="#f5cf79" stroke-width="2" stroke-linecap="round"/>
+    <path d="M24 11V8" stroke="#213f34" stroke-width="1.5"/>
+  </symbol>
+  <symbol id="domino" viewBox="0 0 48 48">
+    <circle cx="24" cy="24" r="24" fill="#203d32"/>
+    <rect x="12" y="17" width="24" height="14" rx="3" fill="#f3cc76" transform="rotate(-17 24 24)"/>
+    <path d="M24 17v14" stroke="#203d32" stroke-width="1.6" transform="rotate(-17 24 24)"/>
+    <path d="M18 24h.01m12-3h.01m0 6h.01" stroke="#203d32" stroke-width="3.2" stroke-linecap="round" transform="rotate(-17 24 24)"/>
+  </symbol>
+  <symbol id="mitten" viewBox="0 0 48 48">
+    <circle cx="24" cy="24" r="24" fill="#edd5af"/>
+    <path d="M19 35c-3-4-7-8-7-12 0-3 3-4 5-2l2 2v-7a7 7 0 0 1 14 0v11c0 4-2 6-3 8Z" fill="#aa3e51"/>
+    <path d="M19 33h11v5H19z" fill="#7b2f40"/>
+    <path d="M26 17v10m-4-5h8m-7-3 6 6m0-6-6 6" stroke="#fff1d7" stroke-width="1.2" stroke-linecap="round"/>
+  </symbol>
+</svg>

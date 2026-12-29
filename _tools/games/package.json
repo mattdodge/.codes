@@ -1,0 +1,10 @@
+{
+  "name": "christmas-games-components",
+  "private": true,
+  "scripts": { "build": "node build.cjs" },
+  "dependencies": {
+    "gestalt": "177.0.12",
+    "react": "19.2.7",
+    "react-dom": "19.2.7"
+  }
+}

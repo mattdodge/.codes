@@ -24,5 +24,9 @@ npm run watch
 
 The standalone tournament archive lives at `/games/`. To add a year, prepend a
 record to `_data/christmas_games.yml` and add its photos to `games/media/`. Include
-each image's file name, caption, and dimensions; add the results and game notes in
+each image's file name and dimensions; add the results and game notes in
 Markdown. The year links, gallery, and all-time stats are built from these records.
+The roster is in `_data/christmas_players.yml`. The Gestalt component templates,
+stylesheet, and player avatar images are committed so GitHub Pages can build with
+Jekyll alone. To regenerate them after editing `_tools/games/build.cjs` or its
+`avatars.svg` artwork, run `npm ci --prefix _tools/games && npm run build --prefix _tools/games`.
