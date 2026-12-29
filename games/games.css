@@ -66,7 +66,10 @@ summary { cursor: pointer; }
 .season > summary:hover, .season[open] > summary { background: var(--wash); }
 .season[open] > summary { border-radius: var(--rounding-400) var(--rounding-400) 0 0; }
 .season-year { font-size: 1.45rem; font-weight: 700; letter-spacing: -.04em; }
-.season-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 0 1rem; }
+.season-meta { display: flex; align-items: center; gap: .6rem; }
+.season-avatar { flex: none; }
+:where(.season-avatar span) { display: block; }
+.season-copy { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 1rem; }
 .season-winner { font-weight: 700; }
 .season-winner small, .season-theme { font-size: .85rem; font-weight: 400; color: var(--muted); }
 .season-toggle { display: grid; place-items: center; width: 2.15rem; height: 2.15rem; border-radius: var(--rounding-circle); }

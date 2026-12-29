@@ -45,6 +45,8 @@ const components = {
   previous: arrow('arrow-back', 'Previous photo', 'previous'),
   next: arrow('arrow-forward', 'Next photo', 'next'),
   'avatar-small': avatar('sm'),
+  // A native details summary accepts phrasing content, so use spans here.
+  'avatar-inline': avatar('sm').replace(/<(\/?)div(?=[ >])/g, '<$1span'),
   'avatar-large': avatar('lg'),
 };
 

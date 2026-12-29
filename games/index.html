@@ -107,8 +107,11 @@ pending_year: 2026
           <summary>
             <span class="season-year">{{ season.year }}</span>
             <span class="season-meta">
-              <span class="season-winner">{{ season.champion }} <small>· Champion</small></span>
-              {% if season.theme %}<span class="season-theme">{{ season.theme }}</span>{% endif %}
+              <span class="season-avatar" aria-hidden="true">{% include christmas_gestalt.html component='avatar-inline' player=season.champion %}</span>
+              <span class="season-copy">
+                <span class="season-winner">{{ season.champion }} <small>· Champion</small></span>
+                {% if season.theme %}<span class="season-theme">{{ season.theme }}</span>{% endif %}
+              </span>
             </span>
             <span class="season-toggle">{% include christmas_gestalt.html component='expand' %}</span>
           </summary>
